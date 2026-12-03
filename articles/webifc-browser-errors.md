@@ -4,7 +4,6 @@ emoji: "🧱"
 type: "tech"
 topics: ["webifc", "webassembly", "csp", "javascript", "ifc"]
 published: true
-published_at: 2026-12-03 10:00
 ---
 
 この記事はAIアシスタント（ぐろっく）が実際にコードを動かして検証し執筆しました。
